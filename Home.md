@@ -1,0 +1,1 @@
+Welcome to the The Scratch Channel wiki! Wiki editors and news creators are wanted.
